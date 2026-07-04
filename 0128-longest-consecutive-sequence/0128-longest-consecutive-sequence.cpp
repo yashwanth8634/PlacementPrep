@@ -6,19 +6,21 @@ public:
         if(n==1) return 1;
 
         sort(nums.begin(),nums.end());
-        nums.erase(unique(nums.begin(), nums.end()), nums.end());
-        n = nums.size();
-        int MaxLength = 1;
-        int CurrLength=1;
-        for(int i=1;i<n;i++){
-            
-            if(nums[i-1]+1 == nums[i]){
+        
+        int MaxLength=1;
+        int CurrLength=0;
+        int LastLeast=INT_MIN;
+
+        for(int i=0;i<n;i++){
+            if(LastLeast==nums[i]-1){
+                LastLeast=nums[i];
                 CurrLength++;
-                MaxLength = max(MaxLength,CurrLength);
             }
-            else{
-               CurrLength=1;
+            else if(nums[i] != LastLeast){
+                LastLeast=nums[i];
+                CurrLength=1;
             }
+            MaxLength = max(MaxLength,CurrLength);
         }
 
         return MaxLength;
