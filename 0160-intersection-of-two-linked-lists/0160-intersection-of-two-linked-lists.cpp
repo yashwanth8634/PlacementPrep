@@ -9,18 +9,17 @@
 class Solution {
 public:
     ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
-        map<ListNode*,int> mp;
-        ListNode* temp = headA;
-        while(temp){
-            mp[temp]=1;
-            temp = temp->next;
-        }
-        temp=headB;
-        while(temp){
-            if(mp.find(temp) != mp.end() ) return temp;
-            temp = temp->next;
+        ListNode* temp1=headA;
+        while(temp1){
+             ListNode* temp2 = headB;
+            while(temp2){
+                if(temp1 == temp2) return temp1;
+                temp2 = temp2->next;
+            }
+            temp1=temp1->next;
         }
 
         return NULL;
+
     }
 };
