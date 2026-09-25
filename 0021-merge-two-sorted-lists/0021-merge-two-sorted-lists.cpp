@@ -11,26 +11,38 @@
 class Solution {
 public:
     ListNode* mergeTwoLists(ListNode* list1, ListNode* list2) {
-        if(list1 == NULL && list2 == NULL) return NULL;
-        multiset<int> st;
-        ListNode* temp = list1;
-        while(temp != NULL){
-            st.insert(temp->val);
-            temp = temp->next;
+        ListNode* dNode = new ListNode(-1);
+        ListNode* t1 = list1;
+        ListNode* t2 = list2;
+        ListNode* temp = dNode;
+        while(t1 && t2){
+            if(t1->val >= t2->val){
+                temp->next=t2;
+                temp=t2;
+                t2=t2->next;
+                
+            }
+            else{
+                temp->next=t1;
+                temp=t1;
+                t1=t1->next;
+                
+            }
         }
-        temp = list2;
-        while(temp != NULL){
-            st.insert(temp->val);
-            temp = temp->next;
+        if(t1 != NULL){
+            while(t1){
+                temp->next=t1;temp=t1;
+                t1=t1->next;
+            }
         }
-        ListNode* currNode = new ListNode(-1);
-        ListNode* newHead=currNode;
-        for(auto it : st){
-            ListNode* newNode = new ListNode(it);
-            currNode->next=newNode;
-            currNode=currNode->next;
+        else{
+            while(t2){
+                temp->next=t2;temp=t2;
+                t2=t2->next;
+            }
         }
 
-        return newHead->next;
+        return dNode->next;
+
     }
 };
