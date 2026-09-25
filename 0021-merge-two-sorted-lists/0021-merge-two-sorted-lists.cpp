@@ -30,16 +30,10 @@ public:
             }
         }
         if(t1 != NULL){
-            while(t1){
-                temp->next=t1;temp=t1;
-                t1=t1->next;
-            }
+            temp->next=t1;
         }
         else{
-            while(t2){
-                temp->next=t2;temp=t2;
-                t2=t2->next;
-            }
+           temp->next=t2;
         }
 
         return dNode->next;
