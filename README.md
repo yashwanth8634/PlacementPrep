@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/yashwanth8634/PlacementPrep/tree/master/0128-longest-consecutive-sequence) |
 | [0560-subarray-sum-equals-k](https://github.com/yashwanth8634/PlacementPrep/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/yashwanth8634/PlacementPrep/tree/master/0704-binary-search) |
+| [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 ## Two Pointers
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0876-middle-of-the-linked-list) |
+| [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Recursion
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0234-palindrome-linked-list) |
+| [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## String
 |  |
@@ -147,4 +150,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/yashwanth8634/PlacementPrep/tree/master/0023-merge-k-sorted-lists) |
+## Design
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
+## Data Stream
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
