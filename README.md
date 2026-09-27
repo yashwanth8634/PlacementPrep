@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/yashwanth8634/PlacementPrep/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/yashwanth8634/PlacementPrep/tree/master/0073-set-matrix-zeroes) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/yashwanth8634/PlacementPrep/tree/master/0128-longest-consecutive-sequence) |
 | [0560-subarray-sum-equals-k](https://github.com/yashwanth8634/PlacementPrep/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/yashwanth8634/PlacementPrep/tree/master/0704-binary-search) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/yashwanth8634/PlacementPrep/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0061-rotate-list) |
+| [0088-merge-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/yashwanth8634/PlacementPrep/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0148-sort-list) |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0148-sort-list) |
 ## Merge Sort
 |  |
