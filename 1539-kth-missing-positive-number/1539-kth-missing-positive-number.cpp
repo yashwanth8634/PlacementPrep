@@ -1,21 +1,15 @@
 class Solution {
 public:
-    bool isIn(vector<int>& v,int num){
-        for(int i =0;i<v.size();i++){
-            if(v[i] == num) return true;
-        }
-        return false;
-    }
     int findKthPositive(vector<int>& arr, int k) {
-        vector<int> m;
-        int a = 1; int j = k;
-        while(j>0){
-            if(isIn(arr,a) == false) {
-                m.push_back(a);
-                j--;
-            }
-            a++; 
+        int n = arr.size();
+        int low = 0;
+        int high = n-1;
+        while(low<=high){
+            int mid = (low+high)/2;
+            int missing = arr[mid]-mid-1;
+            if(missing >= k) high = mid - 1;
+            else low = mid + 1;
         }
-        return m[k-1];
+        return low+k;
     }
 };
