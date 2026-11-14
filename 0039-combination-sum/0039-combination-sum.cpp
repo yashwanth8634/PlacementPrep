@@ -1,26 +1,28 @@
 class Solution {
 public:
-    vector<vector<int>> f(int i,vector<int>& ds,vector<int>& v,int s,int k,vector<vector<int>>& ans){
-        if (s > k) return ans;
-        if(i >= v.size()){
-            if(s == k){
-                ans.push_back({ds});
+    void F(int i,vector<int> &ds,int s,int sum,vector<int> &arr,int n,vector<vector<int>>& ans){
+        if(i == n){
+            if(s == sum){
+                ans.push_back(ds);
             }
-            return ans;
+            return;
         }
-
-        ds.push_back(v[i]);
-        s += v[i];
-        f(i,ds,v,s,k,ans);   //picking
-        ds.pop_back();
-        s -= v[i];
-        f(i+1,ds,v,s,k,ans); //not pick
-
-        return ans;
+       
+        if(arr[i]+s<=sum){
+            ds.push_back(arr[i]);
+            s+=arr[i];
+            F(i,ds,s,sum,arr,n,ans);
+            s-=arr[i];
+            ds.pop_back();
+        }
+        
+       
+        F(i+1,ds,s,sum,arr,n,ans);
     }
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
         vector<int> ds;
         vector<vector<int>> ans;
-        return f(0,ds,candidates,0,target,ans);
+        F(0,ds,0,target,candidates,candidates.size(),ans);
+        return ans;
     }
 };
