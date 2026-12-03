@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/yashwanth8634/PlacementPrep/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/yashwanth8634/PlacementPrep/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/yashwanth8634/PlacementPrep/tree/master/0069-sqrtx) |
+| [0231-power-of-two](https://github.com/yashwanth8634/PlacementPrep/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0509-fibonacci-number) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Simulation
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/yashwanth8634/PlacementPrep/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/yashwanth8634/PlacementPrep/tree/master/0025-reverse-nodes-in-k-group) |
 | [0206-reverse-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/yashwanth8634/PlacementPrep/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0509-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/yashwanth8634/PlacementPrep/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0090-subsets-ii) |
+| [0231-power-of-two](https://github.com/yashwanth8634/PlacementPrep/tree/master/0231-power-of-two) |
 ## Memoization
 |  |
 | ------- |
