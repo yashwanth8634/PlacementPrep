@@ -1,19 +1,18 @@
 class Solution {
 public:
-    vector<vector<int>> ans;
-    void f(vector<int>& nums,int index,vector<int> &arr){
-        if(index >= nums.size()){
-            ans.push_back(arr);
-            return;
-        }
-        arr.push_back(nums[index]);
-        f(nums,index+1,arr);
-        arr.pop_back();
-        f(nums,index+1,arr);
-    }
     vector<vector<int>> subsets(vector<int>& nums) {
-        vector<int> arr={};
-        f(nums,0,arr);
+        int n = nums.size();
+        int subsets = 1 << n;
+        vector<vector<int>> ans;
+        for(int num =0;num<subsets;num++){
+            vector<int> ds={};
+            for(int i=0;i<n;i++){
+                if((num & (1 << i)) > 0 )
+                    ds.push_back(nums[i]);
+            }
+            ans.push_back(ds);
+        }
+
         return ans;
     }
 };
