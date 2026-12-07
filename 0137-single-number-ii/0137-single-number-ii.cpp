@@ -1,15 +1,13 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        map<int,int> mpp;
-        for(auto it: nums){
-            mpp[it]++;
-        }
-        for(auto it: nums){
-            if(mpp[it]==1) return it;
+        int ones=0;
+        int twos=0;
+        for(int i=0;i<nums.size();i++){
+            ones = (ones^nums[i]) & (~twos);
+            twos = (twos^nums[i]) & (~ones);
         }
 
-        return -1;
-        
+        return ones;
     }
 };
