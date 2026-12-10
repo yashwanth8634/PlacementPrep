@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/yashwanth8634/PlacementPrep/tree/master/0020-valid-parentheses) |
+| [0232-implement-queue-using-stacks](https://github.com/yashwanth8634/PlacementPrep/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0234-palindrome-linked-list) |
 | [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/yashwanth8634/PlacementPrep/tree/master/0232-implement-queue-using-stacks) |
 | [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
@@ -238,4 +240,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/yashwanth8634/PlacementPrep/tree/master/0051-n-queens) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/yashwanth8634/PlacementPrep/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
