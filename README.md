@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/yashwanth8634/PlacementPrep/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/1539-kth-missing-positive-number) |
+| [2295-replace-elements-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yashwanth8634/PlacementPrep/tree/master/0160-intersection-of-two-linked-lists) |
 | [0560-subarray-sum-equals-k](https://github.com/yashwanth8634/PlacementPrep/tree/master/0560-subarray-sum-equals-k) |
+| [2295-replace-elements-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2295-replace-elements-in-an-array) |
 ## Union-Find
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/yashwanth8634/PlacementPrep/tree/master/0054-spiral-matrix) |
+| [2295-replace-elements-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2295-replace-elements-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
