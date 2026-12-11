@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/yashwanth8634/PlacementPrep/tree/master/0012-integer-to-roman) |
 | [0073-set-matrix-zeroes](https://github.com/yashwanth8634/PlacementPrep/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/yashwanth8634/PlacementPrep/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/yashwanth8634/PlacementPrep/tree/master/0138-copy-list-with-random-pointer) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/yashwanth8634/PlacementPrep/tree/master/0002-add-two-numbers) |
+| [0012-integer-to-roman](https://github.com/yashwanth8634/PlacementPrep/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/yashwanth8634/PlacementPrep/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/yashwanth8634/PlacementPrep/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/yashwanth8634/PlacementPrep/tree/master/0231-power-of-two) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/yashwanth8634/PlacementPrep/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/yashwanth8634/PlacementPrep/tree/master/0020-valid-parentheses) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashwanth8634/PlacementPrep/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Dynamic Programming
