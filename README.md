@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashwanth8634/PlacementPrep/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/yashwanth8634/PlacementPrep/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/yashwanth8634/PlacementPrep/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/yashwanth8634/PlacementPrep/tree/master/0020-valid-parentheses) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashwanth8634/PlacementPrep/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/yashwanth8634/PlacementPrep/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
