@@ -1,0 +1,19 @@
+class Solution {
+public:
+    string removeDuplicates(string s) {
+        stack<char> st;
+        string ans="";
+        for(int i=0;i<s.size();i++){
+            if(!st.empty() && st.top() == s[i]){
+                ans.pop_back();
+                st.pop();
+            }
+            else{
+                st.push(s[i]);
+                ans+=s[i];
+            }
+        }
+
+        return ans;
+    }
+};
