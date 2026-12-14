@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/yashwanth8634/PlacementPrep/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/yashwanth8634/PlacementPrep/tree/master/0844-backspace-string-compare) |
 | [2295-replace-elements-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2295-replace-elements-in-an-array) |
+| [2390-removing-stars-from-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/2390-removing-stars-from-a-string) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 | [1544-make-the-string-great](https://github.com/yashwanth8634/PlacementPrep/tree/master/1544-make-the-string-great) |
+| [2390-removing-stars-from-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/2390-removing-stars-from-a-string) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## String
 |  |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/yashwanth8634/PlacementPrep/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/yashwanth8634/PlacementPrep/tree/master/1544-make-the-string-great) |
+| [2390-removing-stars-from-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/2390-removing-stars-from-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashwanth8634/PlacementPrep/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3983-subsequence-after-one-replacement](https://github.com/yashwanth8634/PlacementPrep/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
