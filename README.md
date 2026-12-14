@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/yashwanth8634/PlacementPrep/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/yashwanth8634/PlacementPrep/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## String
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/yashwanth8634/PlacementPrep/tree/master/0020-valid-parentheses) |
 | [0709-to-lower-case](https://github.com/yashwanth8634/PlacementPrep/tree/master/0709-to-lower-case) |
 | [0844-backspace-string-compare](https://github.com/yashwanth8634/PlacementPrep/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashwanth8634/PlacementPrep/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3983-subsequence-after-one-replacement](https://github.com/yashwanth8634/PlacementPrep/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
