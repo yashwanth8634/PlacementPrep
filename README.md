@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/yashwanth8634/PlacementPrep/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/yashwanth8634/PlacementPrep/tree/master/1544-make-the-string-great) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/yashwanth8634/PlacementPrep/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/2390-removing-stars-from-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashwanth8634/PlacementPrep/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3983-subsequence-after-one-replacement](https://github.com/yashwanth8634/PlacementPrep/tree/master/3983-subsequence-after-one-replacement) |
