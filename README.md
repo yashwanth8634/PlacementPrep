@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/yashwanth8634/PlacementPrep/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/yashwanth8634/PlacementPrep/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/yashwanth8634/PlacementPrep/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/yashwanth8634/PlacementPrep/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/yashwanth8634/PlacementPrep/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/yashwanth8634/PlacementPrep/tree/master/0051-n-queens) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/yashwanth8634/PlacementPrep/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/yashwanth8634/PlacementPrep/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/yashwanth8634/PlacementPrep/tree/master/0141-linked-list-cycle) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/yashwanth8634/PlacementPrep/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/yashwanth8634/PlacementPrep/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/yashwanth8634/PlacementPrep/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/yashwanth8634/PlacementPrep/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/yashwanth8634/PlacementPrep/tree/master/0232-implement-queue-using-stacks) |
@@ -193,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/yashwanth8634/PlacementPrep/tree/master/0042-trapping-rain-water) |
 | [0509-fibonacci-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0509-fibonacci-number) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashwanth8634/PlacementPrep/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Greedy
@@ -283,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/yashwanth8634/PlacementPrep/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/yashwanth8634/PlacementPrep/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
