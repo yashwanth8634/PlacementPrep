@@ -1,20 +1,20 @@
 class Solution {
 public:
-    int nextGreater(int n,vector<int>& nums){
-        for(int i=(n+1)%nums.size();i<nums.size();i = (i + 1) % nums.size()){
-            if(i == n){
-                return -1;
-            }
-            if(nums[n] < nums[i]) return nums[i];
-
-        }
-        return -1;
-    }
     vector<int> nextGreaterElements(vector<int>& nums) {
-        vector<int> ans;
-        for(int i=0;i<nums.size();i++){
-            ans.push_back(nextGreater(i,nums));
+        int n = nums.size();
+        vector<int> nge(n);
+        stack<int> st;
+
+        for(int i=(2*n)-1;i>=0;i--){
+            while(!st.empty() && st.top() <= nums[i%n]){
+                st.pop();
+            }
+            if(i<n){
+                nge[i]=st.empty()? -1:st.top();
+            }
+            st.push(nums[i%n]);
         }
-        return ans;
+
+        return nge;
     }
 };
