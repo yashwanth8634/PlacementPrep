@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/yashwanth8634/PlacementPrep/tree/master/0162-find-peak-element) |
 | [0260-single-number-iii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0260-single-number-iii) |
+| [0287-find-the-duplicate-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0287-find-the-duplicate-number) |
 | [0496-next-greater-element-i](https://github.com/yashwanth8634/PlacementPrep/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0540-single-element-in-a-sorted-array) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yashwanth8634/PlacementPrep/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0234-palindrome-linked-list) |
+| [0287-find-the-duplicate-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0287-find-the-duplicate-number) |
 | [0844-backspace-string-compare](https://github.com/yashwanth8634/PlacementPrep/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/yashwanth8634/PlacementPrep/tree/master/0162-find-peak-element) |
+| [0287-find-the-duplicate-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/yashwanth8634/PlacementPrep/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/yashwanth8634/PlacementPrep/tree/master/0875-koko-eating-bananas) |
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/yashwanth8634/PlacementPrep/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0287-find-the-duplicate-number) |
 ## Stack
 |  |
 | ------- |
@@ -263,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/yashwanth8634/PlacementPrep/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/yashwanth8634/PlacementPrep/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0260-single-number-iii) |
+| [0287-find-the-duplicate-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0287-find-the-duplicate-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Memoization
 |  |
@@ -290,4 +295,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/yashwanth8634/PlacementPrep/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/yashwanth8634/PlacementPrep/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0503-next-greater-element-ii) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
