@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/yashwanth8634/PlacementPrep/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yashwanth8634/PlacementPrep/tree/master/0160-intersection-of-two-linked-lists) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/yashwanth8634/PlacementPrep/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/yashwanth8634/PlacementPrep/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2295-replace-elements-in-an-array) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/yashwanth8634/PlacementPrep/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/yashwanth8634/PlacementPrep/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/yashwanth8634/PlacementPrep/tree/master/0020-valid-parentheses) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0709-to-lower-case](https://github.com/yashwanth8634/PlacementPrep/tree/master/0709-to-lower-case) |
 | [0844-backspace-string-compare](https://github.com/yashwanth8634/PlacementPrep/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -313,4 +315,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/yashwanth8634/PlacementPrep/tree/master/0084-largest-rectangle-in-histogram) |
+## Sliding Window
+|  |
+| ------- |
+| [0438-find-all-anagrams-in-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/0438-find-all-anagrams-in-a-string) |
 <!---LeetCode Topics End-->
