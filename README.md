@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/yashwanth8634/PlacementPrep/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/yashwanth8634/PlacementPrep/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/yashwanth8634/PlacementPrep/tree/master/0231-power-of-two) |
+| [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
 | [0509-fibonacci-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0509-fibonacci-number) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Simulation
@@ -319,4 +320,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/0438-find-all-anagrams-in-a-string) |
+## Depth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
