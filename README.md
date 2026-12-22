@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/yashwanth8634/PlacementPrep/tree/master/0231-power-of-two) |
 | [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
 | [0509-fibonacci-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0509-fibonacci-number) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2652-sum-multiples](https://github.com/yashwanth8634/PlacementPrep/tree/master/2652-sum-multiples) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Simulation
