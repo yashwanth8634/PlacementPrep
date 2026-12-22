@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/yashwanth8634/PlacementPrep/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/yashwanth8634/PlacementPrep/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/yashwanth8634/PlacementPrep/tree/master/0907-sum-of-subarray-minimums) |
+| [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/yashwanth8634/PlacementPrep/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/yashwanth8634/PlacementPrep/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/yashwanth8634/PlacementPrep/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -246,21 +247,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/yashwanth8634/PlacementPrep/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0148-sort-list) |
 | [0191-number-of-1-bits](https://github.com/yashwanth8634/PlacementPrep/tree/master/0191-number-of-1-bits) |
+| [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/yashwanth8634/PlacementPrep/tree/master/0242-valid-anagram) |
+| [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/yashwanth8634/PlacementPrep/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0148-sort-list) |
+| [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/yashwanth8634/PlacementPrep/tree/master/0023-merge-k-sorted-lists) |
+| [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -381,4 +386,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/0387-first-unique-character-in-a-string) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
