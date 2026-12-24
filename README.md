@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/yashwanth8634/PlacementPrep/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/yashwanth8634/PlacementPrep/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1051-height-checker](https://github.com/yashwanth8634/PlacementPrep/tree/master/1051-height-checker) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/yashwanth8634/PlacementPrep/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/yashwanth8634/PlacementPrep/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/yashwanth8634/PlacementPrep/tree/master/0242-valid-anagram) |
 | [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
+| [1051-height-checker](https://github.com/yashwanth8634/PlacementPrep/tree/master/1051-height-checker) |
 ## Merge Sort
 |  |
 | ------- |
@@ -419,8 +421,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
+| [1051-height-checker](https://github.com/yashwanth8634/PlacementPrep/tree/master/1051-height-checker) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/yashwanth8634/PlacementPrep/tree/master/0319-bulb-switcher) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/yashwanth8634/PlacementPrep/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
