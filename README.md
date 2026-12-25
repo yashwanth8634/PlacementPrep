@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/yashwanth8634/PlacementPrep/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
 | [0509-fibonacci-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0672-bulb-switcher-ii) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2652-sum-multiples](https://github.com/yashwanth8634/PlacementPrep/tree/master/2652-sum-multiples) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/yashwanth8634/PlacementPrep/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0672-bulb-switcher-ii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Memoization
 |  |
@@ -385,10 +387,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
+| [0672-bulb-switcher-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
+| [0672-bulb-switcher-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0672-bulb-switcher-ii) |
 ## Bézout's Lemma
 |  |
 | ------- |
