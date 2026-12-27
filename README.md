@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2520-count-the-digits-that-divide-a-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2652-sum-multiples](https://github.com/yashwanth8634/PlacementPrep/tree/master/2652-sum-multiples) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/2816-double-a-number-represented-as-a-linked-list) |
+| [3894-traffic-signal-color](https://github.com/yashwanth8634/PlacementPrep/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/yashwanth8634/PlacementPrep/tree/master/0844-backspace-string-compare) |
 | [2295-replace-elements-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2295-replace-elements-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/2390-removing-stars-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/yashwanth8634/PlacementPrep/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yashwanth8634/PlacementPrep/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/2390-removing-stars-from-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashwanth8634/PlacementPrep/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3894-traffic-signal-color](https://github.com/yashwanth8634/PlacementPrep/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/yashwanth8634/PlacementPrep/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
