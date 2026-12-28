@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/yashwanth8634/PlacementPrep/tree/master/0303-range-sum-query-immutable) |
 | [0414-third-maximum-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0414-third-maximum-number) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/yashwanth8634/PlacementPrep/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0496-next-greater-element-i](https://github.com/yashwanth8634/PlacementPrep/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0540-single-element-in-a-sorted-array) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/yashwanth8634/PlacementPrep/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/yashwanth8634/PlacementPrep/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/yashwanth8634/PlacementPrep/tree/master/0365-water-and-jug-problem) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/yashwanth8634/PlacementPrep/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0672-bulb-switcher-ii) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/2520-count-the-digits-that-divide-a-number) |
