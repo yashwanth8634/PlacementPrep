@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/yashwanth8634/PlacementPrep/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/yashwanth8634/PlacementPrep/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/yashwanth8634/PlacementPrep/tree/master/0844-backspace-string-compare) |
+| [0901-online-stock-span](https://github.com/yashwanth8634/PlacementPrep/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/yashwanth8634/PlacementPrep/tree/master/0907-sum-of-subarray-minimums) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/yashwanth8634/PlacementPrep/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/yashwanth8634/PlacementPrep/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/yashwanth8634/PlacementPrep/tree/master/0303-range-sum-query-immutable) |
+| [0901-online-stock-span](https://github.com/yashwanth8634/PlacementPrep/tree/master/0901-online-stock-span) |
 | [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
@@ -307,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/yashwanth8634/PlacementPrep/tree/master/0901-online-stock-span) |
 | [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 ## Newton's Method
 |  |
@@ -364,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/yashwanth8634/PlacementPrep/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/yashwanth8634/PlacementPrep/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/yashwanth8634/PlacementPrep/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/yashwanth8634/PlacementPrep/tree/master/0907-sum-of-subarray-minimums) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/yashwanth8634/PlacementPrep/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2104-sum-of-subarray-ranges](https://github.com/yashwanth8634/PlacementPrep/tree/master/2104-sum-of-subarray-ranges) |
