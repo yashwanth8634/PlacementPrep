@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/yashwanth8634/PlacementPrep/tree/master/1051-height-checker) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/yashwanth8634/PlacementPrep/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/yashwanth8634/PlacementPrep/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1472-design-browser-history](https://github.com/yashwanth8634/PlacementPrep/tree/master/1472-design-browser-history) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/yashwanth8634/PlacementPrep/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/1480-running-sum-of-1d-array) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/yashwanth8634/PlacementPrep/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/yashwanth8634/PlacementPrep/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/yashwanth8634/PlacementPrep/tree/master/0904-fruit-into-baskets) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2295-replace-elements-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yashwanth8634/PlacementPrep/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Union-Find
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/yashwanth8634/PlacementPrep/tree/master/1051-height-checker) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Merge Sort
 |  |
 | ------- |
@@ -437,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/yashwanth8634/PlacementPrep/tree/master/1051-height-checker) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Brainteaser
 |  |
 | ------- |
