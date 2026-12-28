@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/yashwanth8634/PlacementPrep/tree/master/0303-range-sum-query-immutable) |
+| [0414-third-maximum-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0414-third-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/yashwanth8634/PlacementPrep/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0540-single-element-in-a-sorted-array) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/yashwanth8634/PlacementPrep/tree/master/0242-valid-anagram) |
+| [0414-third-maximum-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/yashwanth8634/PlacementPrep/tree/master/1051-height-checker) |
 ## Merge Sort
