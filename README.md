@@ -449,4 +449,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/yashwanth8634/PlacementPrep/tree/master/1051-height-checker) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/yashwanth8634/PlacementPrep/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
