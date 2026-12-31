@@ -1,21 +1,9 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        unordered_map<int,int> mp;
-        for(int i=0;i<edges.size();i++){
-            for(int j=0;j<edges[0].size();j++){
-                mp[edges[i][j]]++;
-            }
+        if(edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1]){
+            return edges[0][0];
         }
-
-        int maxVal=-1,maxNode=-1;
-        for(auto it:mp){
-            if(it.second > maxVal){
-                maxVal=it.second;
-                maxNode=it.first;
-            }
-        }
-
-        return maxNode;
+        return edges[0][1];
     }
 };
