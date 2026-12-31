@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/yashwanth8634/PlacementPrep/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/yashwanth8634/PlacementPrep/tree/master/0904-fruit-into-baskets) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/yashwanth8634/PlacementPrep/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yashwanth8634/PlacementPrep/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/yashwanth8634/PlacementPrep/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yashwanth8634/PlacementPrep/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/yashwanth8634/PlacementPrep/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yashwanth8634/PlacementPrep/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/2390-removing-stars-from-a-string) |
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/0387-first-unique-character-in-a-string) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/yashwanth8634/PlacementPrep/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Bucket Sort
 |  |
