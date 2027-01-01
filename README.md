@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/yashwanth8634/PlacementPrep/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/yashwanth8634/PlacementPrep/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/yashwanth8634/PlacementPrep/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/yashwanth8634/PlacementPrep/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/yashwanth8634/PlacementPrep/tree/master/0209-minimum-size-subarray-sum) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/yashwanth8634/PlacementPrep/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/yashwanth8634/PlacementPrep/tree/master/0085-maximal-rectangle) |
+| [0152-maximum-product-subarray](https://github.com/yashwanth8634/PlacementPrep/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0509-fibonacci-number) |
 | [0907-sum-of-subarray-minimums](https://github.com/yashwanth8634/PlacementPrep/tree/master/0907-sum-of-subarray-minimums) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashwanth8634/PlacementPrep/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
