@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/yashwanth8634/PlacementPrep/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/yashwanth8634/PlacementPrep/tree/master/0209-minimum-size-subarray-sum) |
+| [0229-majority-element-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0229-majority-element-ii) |
 | [0260-single-number-iii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/yashwanth8634/PlacementPrep/tree/master/0303-range-sum-query-immutable) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/yashwanth8634/PlacementPrep/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yashwanth8634/PlacementPrep/tree/master/0160-intersection-of-two-linked-lists) |
+| [0229-majority-element-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/yashwanth8634/PlacementPrep/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/yashwanth8634/PlacementPrep/tree/master/0148-sort-list) |
+| [0229-majority-element-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/yashwanth8634/PlacementPrep/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0912-sort-an-array) |
@@ -431,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/yashwanth8634/PlacementPrep/tree/master/0387-first-unique-character-in-a-string) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/yashwanth8634/PlacementPrep/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -460,4 +464,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/yashwanth8634/PlacementPrep/tree/master/1791-find-center-of-star-graph) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/yashwanth8634/PlacementPrep/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
