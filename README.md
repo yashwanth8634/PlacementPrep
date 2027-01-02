@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/yashwanth8634/PlacementPrep/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/yashwanth8634/PlacementPrep/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/yashwanth8634/PlacementPrep/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/yashwanth8634/PlacementPrep/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/yashwanth8634/PlacementPrep/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/yashwanth8634/PlacementPrep/tree/master/0704-binary-search) |
@@ -490,4 +491,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/yashwanth8634/PlacementPrep/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/yashwanth8634/PlacementPrep/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/yashwanth8634/PlacementPrep/tree/master/0145-binary-tree-postorder-traversal) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/yashwanth8634/PlacementPrep/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
